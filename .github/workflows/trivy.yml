@@ -1,6 +1,6 @@
  name: trivy
 
-  on:
+ on:
     push:
       branches: [ "main" ] # Helps prevent vulnerable code from landing on default branch
     pull_request:
@@ -8,10 +8,10 @@
     schedule:
       - cron: '24 1 * * 5' # Weekly re-scan (Fridays 01:24 UTC) to catch new CVEs on old images
 
-  permissions:
+ permissions:
     contents: read
 
-  jobs:
+ jobs:
     build:
       permissions:
         contents: read 
